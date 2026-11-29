@@ -1,6 +1,10 @@
+<p align="center"><img src="logo.png" width="96" alt="Hypurrfund logo"></p>
+
 # Hypurrfund
 
 **A semi-autonomous agentic trading firm.**
+
+*Hyperfund, also written Hypurrfund. Not affiliated with HyperFund or HyperVerse.*
 
 Hypurrfund is a quantitative trading firm purpose-built for the agentic era. We design, validate, and deploy autonomous trading systems on Hyperliquid — the most technically sophisticated venue in digital assets — and we build the research, risk, and execution platform that makes those systems trustworthy.
 
@@ -30,6 +34,8 @@ We are research-led and execution-disciplined. Both halves matter equally.
 
 **A market data infrastructure** — a live, continuously operating platform spanning the Hyperliquid ecosystem, feeding researchers who study the market and agents who reason against it from the same source of truth.
 
+**An execution and risk layer** — an execution engine isolated from the research agents, with a pre-trade risk firewall, kill switch and position reconciliation enforced in code. It runs on Hyperliquid testnet by default; live trading needs the principal's explicit approval.
+
 **A governance model** — a separation between creation and validation that no team can override, and a human authority that sits at the kill switch.
 
 **An agent fleet** — a distributed organization of specialized AI agents, spanning frontier cloud models and self-hosted inference, working under a single discipline.
@@ -47,11 +53,11 @@ We are research-led and execution-disciplined. Both halves matter equally.
 
 ## Roadmap
 
-**Phase I — Foundation.** Multi-agent infrastructure, live market data, and the research platform.
+**Phase I — Foundation** *(done)*. Multi-agent infrastructure, live market data, and the research platform.
 
-**Phase II — Research and validation.** A validated, net-profitable strategy that has survived independent adversarial review.
+**Phase II — Research and validation** *(in progress)*. A validated, net-profitable strategy that has survived independent adversarial review.
 
-**Phase III — Execution layer.** A deterministic, auditable execution and risk stack, isolated from the research agents that propose its inputs.
+**Phase III — Execution layer** *(built; testnet trials next)*. A deterministic, auditable execution and risk stack, isolated from the research agents that propose its inputs.
 
 **Phase IV — Controlled deployment.** Small-scale live operation with strict guardrails and human approval gates.
 
@@ -69,13 +75,15 @@ This document describes the firm we are building and the principles by which we 
 
 ## Contact
 
-**hyperfund.dev** · **@hypurrfund**
+[hyperfund.dev](https://hyperfund.dev) · [@hypurrfund on X](https://x.com/hypurrfund) · [github.com/Hypurrfund](https://github.com/Hypurrfund)
 
 ---
 
 # Hypurrfund（中文版）
 
 **一家半自主的智能体交易公司。**
+
+*Hyperfund，亦写作 Hypurrfund。与 HyperFund 或 HyperVerse 无任何关联。*
 
 Hypurrfund 是一家为智能体时代而生的量化交易公司。我们在 Hyperliquid——数字资产领域技术最先进的交易场所——之上设计、验证与部署自主交易系统，并构建使这些系统值得信赖的研究、风险与执行平台。
 
@@ -103,6 +111,8 @@ Hypurrfund 是一家为智能体时代而生的量化交易公司。我们在 Hy
 
 **行情数据基础设施** —— 一套横跨 Hyperliquid 生态、持续运行的实时平台，让研究市场的研究员与对市场进行推理的智能体，共用同一个真理之源。
 
+**执行与风险层** —— 一套与研究智能体相隔离的执行引擎，交易前风险防火墙、停止开关与持仓对账均由代码强制执行。默认运行于 Hyperliquid 测试网；实盘交易须经负责人明确批准。
+
 **治理模型** —— 创造与验证的相互分离，任何团队不得逾越；以及位于停止开关处的人类权威。
 
 **智能体团队** —— 一支由专门化 AI 智能体构成的分布式组织，同时覆盖前沿云端模型与自托管推理，遵循同一条纪律。
@@ -120,11 +130,11 @@ Hypurrfund 是一家为智能体时代而生的量化交易公司。我们在 Hy
 
 ## 路线图
 
-**阶段 I —— 地基。** 多智能体基础设施、实时行情数据、研究平台。
+**阶段 I —— 地基**（已完成）。 多智能体基础设施、实时行情数据、研究平台。
 
-**阶段 II —— 研究与验证。** 一个经过验证、扣除成本后净盈利、并已通过独立对抗性审查的策略。
+**阶段 II —— 研究与验证**（进行中）。 一个经过验证、扣除成本后净盈利、并已通过独立对抗性审查的策略。
 
-**阶段 III —— 执行层。** 一套确定、可审计的执行与风险体系，与其提出输入的智能体彼此隔离。
+**阶段 III —— 执行层**（已建成；即将测试网试运行）。 一套确定、可审计的执行与风险体系，与其提出输入的智能体彼此隔离。
 
 **阶段 IV —— 受控部署。** 小规模实盘运行，具备严格护栏与人工审批关口。
 
@@ -142,4 +152,4 @@ Hypurrfund 建在 Hyperliquid 之上。我们的焦点是交易场所周围的�
 
 ## 联系
 
-**hyperfund.dev** · **@hypurrfund**
+[hyperfund.dev](https://hyperfund.dev) · [X 上的 @hypurrfund](https://x.com/hypurrfund) · [github.com/Hypurrfund](https://github.com/Hypurrfund)
