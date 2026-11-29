@@ -2,7 +2,7 @@
 
 **A semi-autonomous agentic trading firm.**
 
-*Hyperfund, also written Hypurrfund. Not affiliated with HyperFund or HyperVerse.*
+*Not affiliated with HyperFund or HyperVerse.*
 
 Hypurrfund is a quantitative trading firm purpose-built for the agentic era. We design, validate, and deploy autonomous trading systems on Hyperliquid — the most technically sophisticated venue in digital assets — and we build the research, risk, and execution platform that makes those systems trustworthy.
 
@@ -73,7 +73,7 @@ This document describes the firm we are building and the principles by which we 
 
 ## Contact
 
-[hyperfund.dev](https://hyperfund.dev) · [@hypurrfund on X](https://x.com/hypurrfund) · [github.com/Hypurrfund](https://github.com/Hypurrfund)
+[hypurr.fund](https://hypurr.fund) · [@hypurrfund on X](https://x.com/hypurrfund) · [github.com/Hypurrfund](https://github.com/Hypurrfund)
 
 ---
 
@@ -81,7 +81,7 @@ This document describes the firm we are building and the principles by which we 
 
 **一家半自主的智能体交易公司。**
 
-*Hyperfund，亦写作 Hypurrfund。与 HyperFund 或 HyperVerse 无任何关联。*
+*与 HyperFund 或 HyperVerse 无任何关联。*
 
 Hypurrfund 是一家为智能体时代而生的量化交易公司。我们在 Hyperliquid——数字资产领域技术最先进的交易场所——之上设计、验证与部署自主交易系统，并构建使这些系统值得信赖的研究、风险与执行平台。
 
@@ -150,4 +150,4 @@ Hypurrfund 建在 Hyperliquid 之上。我们的焦点是交易场所周围的�
 
 ## 联系
 
-[hyperfund.dev](https://hyperfund.dev) · [X 上的 @hypurrfund](https://x.com/hypurrfund) · [github.com/Hypurrfund](https://github.com/Hypurrfund)
+[hypurr.fund](https://hypurr.fund) · [X 上的 @hypurrfund](https://x.com/hypurrfund) · [github.com/Hypurrfund](https://github.com/Hypurrfund)
