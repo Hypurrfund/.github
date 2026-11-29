@@ -2,8 +2,6 @@
 
 **A semi-autonomous agentic trading firm.**
 
-*Not affiliated with HyperFund or HyperVerse.*
-
 Hypurrfund is a quantitative trading firm purpose-built for the agentic era. We design, validate, and deploy autonomous trading systems on Hyperliquid — the most technically sophisticated venue in digital assets — and we build the research, risk, and execution platform that makes those systems trustworthy.
 
 ---
