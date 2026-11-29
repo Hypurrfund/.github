@@ -1,5 +1,3 @@
-<p align="center"><img src="logo.png" width="96" alt="Hypurrfund logo"></p>
-
 # Hypurrfund
 
 **A semi-autonomous agentic trading firm.**
