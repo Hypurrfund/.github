@@ -1,6 +1,6 @@
 # Hypurrfund
 
-**An agentic quantitative trading firm. Built on Hyperliquid.**
+**An agentic quantitative trading firm. Powered by Hyperliquid.**
 
 Hypurrfund trades its own capital on Hyperliquid as an institutional-grade desk: specialized AI agents research and engineer strategies, deterministic code executes them, and a human holds the kill switch.
 
@@ -15,7 +15,7 @@ We built [hypurr.sh](https://hypurr.sh), the research and trading platform that 
 
 ## hypurr.sh
 
-An agentic AI quant desk for Hyperliquid: research with a team of AI agents on the models you choose, a signed Library of 1000+ strategies, honest backtests with fees, slippage and funding always on, and an institutional-grade trading screen. Non-custodial and private by design. Now in private, founder-gated alpha, live on Hyperliquid mainnet. [Request access](https://hypurr.sh).
+An agentic AI quant desk powered by Hyperliquid: research with a team of AI agents on the models you choose (bring your own API keys, zero data retention), an Ed25519-signed Library of 500+ strategies, honest Rust backtests with fees, slippage and hourly funding always on, and an institutional-grade trading screen. Non-custodial and private by design. Now in private, founder-gated beta (`v0.1.0-beta`), live on Hyperliquid mainnet at [app.hypurr.sh](https://app.hypurr.sh). [Request access](https://hypurr.sh).
 
 ## Operating principles
 
@@ -40,7 +40,7 @@ Hypurrfund is an independent firm with no official affiliation with, or endorsem
 
 # Hypurrfund（中文版）
 
-**一家智能体量化交易公司。构建于 Hyperliquid 之上。**
+**一家智能体量化交易公司。Powered by Hyperliquid。**
 
 *与 HyperFund 或 HyperVerse 无任何关联。*
 
@@ -57,7 +57,7 @@ Hypurrfund 以机构级交易台的方式在 Hyperliquid 上交易自有资本�
 
 ## hypurr.sh
 
-面向 Hyperliquid 的智能体 AI 量化交易台：在你选择的模型上与一组 AI 智能体协作研究；经签名的策略库收录 1000+ 个策略；回测始终计入手续费、滑点与资金费率；并配有机构级的交易界面。非托管，隐私源于设计。现处于私密的、由创始人把关的 Alpha 阶段，已在 Hyperliquid 主网上线运行。[申请访问](https://hypurr.sh)。
+由 Hyperliquid 驱动的智能体 AI 量化交易台：使用自有 API 密钥在你选择的模型上与一组 AI 智能体协作研究（零数据留存）；经 Ed25519 签名的策略库收录 500+ 个策略；Rust 回测引擎始终计入手续费、滑点与每小时资金费率；并配有机构级的交易界面。非托管，隐私源于设计。现处于私密的、由创始人把关的 Beta 阶段（`v0.1.0-beta`），已在 Hyperliquid 主网上线运行（[app.hypurr.sh](https://app.hypurr.sh)）。[申请访问](https://hypurr.sh)。
 
 ## 运营原则
 
